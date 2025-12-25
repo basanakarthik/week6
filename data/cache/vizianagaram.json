@@ -1,0 +1,44 @@
+{
+  "coord": {
+    "lon": 83.4167,
+    "lat": 18.1167
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 25.98,
+    "feels_like": 25.98,
+    "temp_min": 25.98,
+    "temp_max": 25.98,
+    "pressure": 1015,
+    "humidity": 48,
+    "sea_level": 1015,
+    "grnd_level": 1009
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.05,
+    "deg": 77,
+    "gust": 1.76
+  },
+  "clouds": {
+    "all": 41
+  },
+  "dt": 1766643791,
+  "sys": {
+    "country": "IN",
+    "sunrise": 1766624097,
+    "sunset": 1766663852
+  },
+  "timezone": 19800,
+  "id": 1253084,
+  "name": "Vizianagaram",
+  "cod": 200
+}
